@@ -1,3 +1,5 @@
+<img width="1142" height="177" alt="image" src="https://github.com/user-attachments/assets/34f2d5b3-fca5-414a-b016-41a8362e9e45" />
+
 # DIO Agent com especialização em AppSec
 
 Este projeto especializa o DIO Agent em Segurança de Aplicações (AppSec). Ele ajuda estudantes a analisar código de forma defensiva, entender riscos e aprender como corrigi-los.
