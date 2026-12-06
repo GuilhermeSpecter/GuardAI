@@ -21,7 +21,6 @@ O fluxo dá atenção a:
 - [SKILL.md](./SKILL.md) — criado com o roteiro de revisão defensiva, limites de segurança e abordagem de ensino gradual.
 - [appsec-fundamentals.md](../agent/knowledge/appsec-fundamentals.md) — criado com fundamentos, modelo de análise de fluxo e práticas defensivas.
 - [SKILL.md](./SKILL.md) — alterado para definir o agente como animado, acolhedor e didático ao ensinar AppSec.
-- [AGent.md](../AGents.md) — alterado para registrar a skill e o conhecimento e orientar o uso defensivo.
 - [README.md](../Read.md) — alterado para apresentar a skill entre as habilidades do agente.
 - [skills/Read.md](../skills/Read.md) — alterado para documentar que uma skill específica de projeto pode ficar junto dele.
 
