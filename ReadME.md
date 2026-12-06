@@ -25,15 +25,6 @@ O fluxo dá atenção a:
 - [README.md](../Read.md) — alterado para apresentar a skill entre as habilidades do agente.
 - [skills/Read.md](../skills/Read.md) — alterado para documentar que uma skill específica de projeto pode ficar junto dele.
 
-## Como usar em um harness
-
-O DIO Agent não é um executável separado: suas instruções ficam nos arquivos do projeto. Para usá-lo:
-
-1. Abra no harness compatível a **pasta raiz do repositório**, onde está o [AGent.md](../AGent.md).
-2. Inicie uma conversa no Hermes Agent. Ele deve ler as instruções do projeto automaticamente.
-3. Peça uma revisão defensiva, por exemplo: “Revise este trecho de código com foco em AppSec, explique o risco de forma simples e me ajude a pensar na correção.”
-4. Compartilhe apenas código e ambientes que você tem autorização para analisar. Se o contexto necessário não estiver claro, o agente fará uma pergunta antes de concluir.
-
 O roteiro não fornece payloads nem passos operacionais de exploração. Ele prioriza evidências, explicação em alto nível e aprendizado progressivo.
 
 ## Melhoria escolhida
